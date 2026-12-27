@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Can's developer portfolio — Python, application development and personal projects.">
+  <title>RRedza — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="RRedza home">RRedza<span>.</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#skills" data-i18n="navSkills">Skills</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-switch" id="languageToggle" type="button" aria-label="Switch language">TR <span>/</span> EN</button>
+      <a class="header-github" href="https://github.com/RRedza" target="_blank" rel="noreferrer" aria-label="GitHub profile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.78 2.03 3.53 1.44.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.24-5.1 5.51.4.35.75 1.03.75 2.08V22c0 .29.2.63.76.52A11.1 11.1 0 0 0 12 .9Z"/></svg>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="eyebrow">DEVELOPER PORTFOLIO</span></div>
+        <p class="hero-kicker" data-i18n="hello">Hello, I'm</p>
+        <h1>Can<span class="accent">.</span></h1>
+        <h2 data-i18n="heroTitle">Building useful things with code.</h2>
+        <p class="hero-description" data-i18n="heroText">I'm an aspiring software developer focused on Python and application development. I enjoy turning practical ideas into working projects.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#projects"><span data-i18n="viewProjects">Explore projects</span><span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#contact" data-i18n="getInTouch">Get in touch</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/RRedza" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          <a href="https://www.youtube.com/@RRedza" target="_blank" rel="noreferrer">YouTube <span>↗</span></a>
+          <a href="https://kick.com/rredza" target="_blank" rel="noreferrer">Kick <span>↗</span></a>
+          <a href="https://www.instagram.com/erogluumutcan0/" target="_blank" rel="noreferrer">Instagram <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative code illustration">
+        <div class="orbit orbit-large"></div><div class="orbit orbit-small"></div>
+        <div class="code-window">
+          <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>about_can.py</span><span class="window-lock">⌘</span></div>
+          <div class="code-content">
+            <p><span class="line-no">01</span><span class="code-purple">class</span> <span class="code-blue">Developer</span>:</p>
+            <p><span class="line-no">02</span>&nbsp;&nbsp;name = <span class="code-green">"Can"</span></p>
+            <p><span class="line-no">03</span>&nbsp;&nbsp;focus = <span class="code-green">"Python"</span></p>
+            <p><span class="line-no">04</span>&nbsp;&nbsp;status = <span class="code-green">"Always learning"</span></p>
+            <p><span class="line-no">05</span></p>
+            <p><span class="line-no">06</span>&nbsp;&nbsp;<span class="code-purple">def</span> <span class="code-yellow">build</span>(self):</p>
+            <p><span class="line-no">07</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-purple">return</span> <span class="code-green">"What's next?"</span><span class="cursor"></span></p>
+          </div>
+          <div class="window-bottom"><span><i></i> Python</span><span>UTF-8&nbsp;&nbsp; LF</span></div>
+        </div>
+        <div class="visual-tag tag-top"> <span>✳</span> <span data-i18n="tagBuild">Build. Learn. Repeat.</span></div>
+        <div class="visual-tag tag-bottom"><span class="tag-square"></span> <span>RRedza / 2026</span></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span><span data-i18n="scroll">SCROLL TO EXPLORE</span></a>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-heading"><p class="section-index">01 / <span data-i18n="aboutLabel">ABOUT</span></p><h2 data-i18n="aboutTitle">A little about me.</h2></div>
+      <div class="about-grid">
+        <p class="about-lead" data-i18n="aboutLead">Curiosity drives me. Code gives me a way to turn that curiosity into something useful.</p>
+        <div class="about-body">
+          <p data-i18n="aboutText">I'm Can, an aspiring software developer mainly working with Python and building applications. I like learning by doing: exploring tools, solving problems and improving projects step by step.</p>
+          <p data-i18n="aboutText2">This site is my home on the web — a place to share what I'm building, what I'm learning and where I'm heading next.</p>
+          <a class="text-link" href="https://github.com/RRedza" target="_blank" rel="noreferrer"><span data-i18n="moreGithub">More on GitHub</span> <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap projects-section" id="projects">
+      <div class="section-heading heading-row"><div><p class="section-index">02 / <span data-i18n="projectsLabel">SELECTED WORK</span></p><h2 data-i18n="projectsTitle">Projects in progress.</h2></div><a class="text-link" href="https://github.com/RRedza?tab=repositories" target="_blank" rel="noreferrer"><span data-i18n="allRepos">All repositories</span> ↗</a></div>
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card project-featured">
+          <div class="project-art cleancore-art"><div class="art-grid"></div><div class="app-mockup"><div class="mock-sidebar"><b>CC</b><i></i><i></i><i></i></div><div class="mock-main"><div class="mock-line wide"></div><div class="mock-line"></div><div class="mock-stats"><i></i><i></i><i></i></div><div class="mock-progress"><i></i></div><div class="mock-line short"></div></div></div><span class="art-label">SYSTEM / UTILITY</span></div>
+          <div class="project-info"><div class="project-topline"><span class="project-type" data-i18n="desktopApp">DESKTOP APPLICATION</span><span class="project-status"><i></i><span data-i18n="inDevelopment">IN DEVELOPMENT</span></span></div><h3>CleanCore</h3><p data-i18n="cleanCoreDesc">A Windows cleanup and maintenance utility built with Python. Designed to make routine system cleanup easier through a simple desktop interface.</p><div class="tech-list"><span>Python</span><span>PySide6</span><span>psutil</span></div><a class="project-link" href="https://github.com/RRedza" target="_blank" rel="noreferrer"><span data-i18n="viewOnGithub">View on GitHub</span> <b>↗</b></a></div>
+        </article>
+        <article class="project-card project-placeholder"><div class="placeholder-icon">＋</div><p class="project-type" data-i18n="nextProject">NEXT PROJECT</p><h3 data-i18n="comingSoon">Coming soon.</h3><p data-i18n="nextProjectDesc">New ideas and experiments will show up here as they take shape.</p><span class="placeholder-foot" data-i18n="workInProgress">SPACE FOR WHAT'S NEXT</span></article>
+      </div>
+      <p class="section-note" data-i18n="projectNote">More projects will be added as they become ready to share.</p>
+    </section>
+
+    <section class="section-wrap skills-section" id="skills">
+      <div class="section-heading"><p class="section-index">03 / <span data-i18n="skillsLabel">TOOLKIT</span></p><h2 data-i18n="skillsTitle">Tools I work with.</h2></div>
+      <div class="skills-layout"><p class="skills-intro" data-i18n="skillsIntro">My current toolkit is growing with every project. These are the technologies and tools I'm exploring and using.</p><div class="skills-list">
+        <div class="skill-row"><span class="skill-name">Python</span><span class="skill-category" data-i18n="primaryFocus">PRIMARY FOCUS</span><div class="skill-bar"><i style="--level:82%"></i></div></div>
+        <div class="skill-row"><span class="skill-name">PySide6</span><span class="skill-category" data-i18n="appDevelopment">APP DEVELOPMENT</span><div class="skill-bar"><i style="--level:62%"></i></div></div>
+        <div class="skill-row"><span class="skill-name">HTML & CSS</span><span class="skill-category" data-i18n="webBasics">WEB FUNDAMENTALS</span><div class="skill-bar"><i style="--level:58%"></i></div></div>
+        <div class="skill-row"><span class="skill-name">JavaScript</span><span class="skill-category" data-i18n="learning">LEARNING</span><div class="skill-bar"><i style="--level:38%"></i></div></div>
+        <div class="skill-row"><span class="skill-name">Git & GitHub</span><span class="skill-category" data-i18n="workflow">WORKFLOW</span><div class="skill-bar"><i style="--level:55%"></i></div></div>
+      </div></div>
+      <p class="skill-disclaimer" data-i18n="skillDisclaimer">Skill indicators are a snapshot of my current learning focus, not formal proficiency ratings.</p>
+    </section>
+
+    <section class="section-wrap github-section" id="github">
+      <div class="github-panel"><div><p class="section-index">04 / GITHUB</p><h2 data-i18n="githubTitle">Open source, ongoing progress.</h2><p data-i18n="githubText">Follow my repositories and see what I'm working on.</p><a class="button button-primary" href="https://github.com/RRedza" target="_blank" rel="noreferrer"><span data-i18n="visitGithub">Visit GitHub</span> <span>↗</span></a></div><div class="github-stats"><div class="stat"><strong id="repoCount">—</strong><span data-i18n="publicRepos">PUBLIC REPOSITORIES</span></div><div class="stat"><strong id="followerCount">—</strong><span data-i18n="followers">FOLLOWERS</span></div><div class="stat"><strong id="followingCount">—</strong><span data-i18n="following">FOLLOWING</span></div><p class="stats-note" id="githubStatus" data-i18n="statsLoading">Loading public GitHub profile data…</p></div></div>
+    </section>
+
+    <section class="section-wrap contact-section" id="contact">
+      <div class="section-heading"><p class="section-index">05 / <span data-i18n="contactLabel">CONTACT</span></p><h2 data-i18n="contactTitle">Have something in mind?</h2></div>
+      <div class="contact-panel"><div><p data-i18n="contactText">Whether it's a project, an idea or just a conversation about technology, feel free to reach out.</p><a class="contact-email" href="mailto:erogluumutcan001@gmail.com">erogluumutcan001@gmail.com <span>↗</span></a></div><div class="contact-mark">LET'S<br><span>CONNECT</span><b>↗</b></div></div>
+    </section>
+
+    <section class="section-wrap social-section" id="social">
+      <div class="social-heading"><p class="section-index">06 / <span data-i18n="elsewhere">ELSEWHERE</span></p><h2 data-i18n="socialTitle">Find me online.</h2></div>
+      <div class="social-grid">
+        <a href="https://github.com/RRedza" target="_blank" rel="noreferrer"><span class="social-name">GitHub</span><span class="social-handle">@RRedza</span><span class="social-arrow">↗</span></a>
+        <a href="https://www.youtube.com/@RRedza" target="_blank" rel="noreferrer"><span class="social-name">YouTube</span><span class="social-handle">@RRedza</span><span class="social-arrow">↗</span></a>
+        <a href="https://kick.com/rredza" target="_blank" rel="noreferrer"><span class="social-name">Kick</span><span class="social-handle">/rredza</span><span class="social-arrow">↗</span></a>
+        <a href="https://www.instagram.com/erogluumutcan0/" target="_blank" rel="noreferrer"><span class="social-name">Instagram</span><span class="social-handle">@erogluumutcan0</span><span class="social-arrow">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#home">RRedza<span>.</span></a><p data-i18n="footerMade">Designed & built with curiosity.</p><span>© <span id="year"></span> RRedza</span><a href="#home" class="back-top" aria-label="Back to top">↑</a></footer>
+</body>
+</html>
